@@ -54,6 +54,8 @@ abstract class ElementList extends Element implements ElementListInterface, Coun
     /**
      * Ensure that listItems is populated by calling the concrete implementation's
      * buildListItemCache() method.
+     *
+     * @todo FRAMEWORK_7_0: Replace __wakeup() with __serialize()/__unserialize() (keep reading legacy payloads).
      */
     public function __wakeup(): void
     {

@@ -256,6 +256,8 @@ class Horde_Xml_Element implements ArrayAccess
     /**
      * Unserialization handler; handles $this->_element being an instance of
      * DOMElement or Horde_Xml_Element, or parses it as an XML string.
+     *
+     * @todo FRAMEWORK_7_0: Replace __wakeup() with __serialize()/__unserialize() (keep reading legacy payloads).
      */
     public function __wakeup()
     {
@@ -312,6 +314,8 @@ class Horde_Xml_Element implements ArrayAccess
      * Prepare for serialization
      *
      * @return array
+     *
+     * @todo FRAMEWORK_7_0: Replace __sleep() with __serialize()/__unserialize() (keep reading legacy payloads).
      */
     public function __sleep()
     {

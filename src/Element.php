@@ -256,6 +256,8 @@ class Element implements ElementInterface, ArrayAccess
     /**
      * Unserialization handler; handles $this->element being an instance of
      * DOMElement or Element, or parses it as an XML string.
+     *
+     * @todo FRAMEWORK_7_0: Replace __wakeup() with __serialize()/__unserialize() (keep reading legacy payloads).
      */
     public function __wakeup(): void
     {
@@ -317,6 +319,8 @@ class Element implements ElementInterface, ArrayAccess
      * Prepare for serialization.
      *
      * @return array<string>
+     *
+     * @todo FRAMEWORK_7_0: Replace __sleep() with __serialize()/__unserialize() (keep reading legacy payloads).
      */
     public function __sleep(): array
     {
